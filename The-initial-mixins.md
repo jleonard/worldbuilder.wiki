@@ -23,6 +23,7 @@ The `initial` mixins can be used to reset a css property back to it's initial va
 | #initial._(float)  | none |  
 
 **The Box Model**  
+
 | mixin  | css value |
 |---|---|
 | #inital._(height)  | auto  | 
