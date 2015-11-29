@@ -54,3 +54,17 @@ The `initial` mixins can be used to reset a css property back to it's initial va
 | #initial._(letter-spacing)  | normal  | 
 | #initial._(line-height)  | normal | 
 | #initial._(text-transform)  | none |  
+| #initial._(text-shadow)  | none |  
+
+**Misc**  
+
+| mixin  | css value |
+|---|---|
+| #inital._(background-color)  | transparent  | 
+| #initial._(background-image)  | none  | 
+| #initial._(box-shadow)  | none  | 
+| #initial._(cursor)  | auto  | 
+| #initial._(overflow)  | visible | 
+| #initial._(transform)  | none |  
+| #initial._(transition)  | all 0 ease 0 |  
+| #initial._(z-index)  | auto | 
