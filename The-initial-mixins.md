@@ -12,15 +12,15 @@ The `initial` mixins can be used to reset a css property back to it's initial va
 
 **Positioning** 
 
-| mixin  | css value |
-|---|---|
-| #inital._(position)  | static  |
-| #initial._(top)  | auto  |
-| #initial._(right)  | auto  |
-| #initial._(bottom)  | auto  |
-| #initial._(left)  | auto |
-| #initial._(clear)  | none |
-| #initial._(float)  | none |  
+| property  | mixin  | css value |
+|---|---|---|
+| position | #inital._(position)  | static  |
+| top | #initial._(top)  | auto  |
+| right | #initial._(right)  | auto  |
+| bottom | #initial._(bottom)  | auto  |
+| left | #initial._(left)  | auto |
+| clear | #initial._(clear)  | none |
+| float | #initial._(float)  | none |  
 
 **The Box Model**  
 
