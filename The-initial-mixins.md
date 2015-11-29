@@ -36,8 +36,4 @@ The `initial` mixins can be used to reset a css property back to it's initial va
 | #initial._(margin-bottom)  | 0 |  
 | #initial._(margin-left)  | 0 | 
 | #initial._(margin-right)  | 0 | 
-| #initial._(padding)  | 0 | 
-| #initial._(padding-top)  | 0 | 
-| #initial._(padding-bottom)  | 0 |  
-| #initial._(padding-left)  | 0 | 
-| #initial._(padding-right)  | 0 | 
+
