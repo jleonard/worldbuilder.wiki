@@ -25,7 +25,8 @@ The `initial` mixins can be used to reset a css property back to it's initial va
 **The Box Model**  
 
 | mixin  | css value |
-|---|---|
+|---|---|  
+| #inital._(box-sizing)  | content-box  |
 | #inital._(height)  | auto  | 
 | #initial._(width)  | auto  | 
 | #initial._(max-height)  | auto  | 
