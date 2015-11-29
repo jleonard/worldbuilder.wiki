@@ -25,15 +25,20 @@ The `initial` mixins can be used to reset a css property back to it's initial va
 **The Box Model**  
 | mixin  | css value |
 |---|---|
-| #inital._(height)  | auto  |
-| #initial._(width)  | auto  |
-| #initial._(max-height)  | auto  |
-| #initial._(max-width)  | auto  |
-| #initial._(min-height)  | auto |
-| #initial._(min-width)  | auto |
+| #inital._(height)  | auto  | 
+| #initial._(width)  | auto  | 
+| #initial._(max-height)  | auto  | 
+| #initial._(max-width)  | auto  | 
+| #initial._(min-height)  | auto | 
+| #initial._(min-width)  | auto | 
 | #initial._(margin)  | 0 | 
 | #initial._(margin-top)  | 0 | 
 | #initial._(margin-bottom)  | 0 |  
 | #initial._(margin-left)  | 0 | 
 | #initial._(margin-right)  | 0 | 
+| #initial._(padding)  | 0 | 
+| #initial._(padding-top)  | 0 | 
+| #initial._(padding-bottom)  | 0 |  
+| #initial._(padding-left)  | 0 | 
+| #initial._(padding-right)  | 0 | 
 
