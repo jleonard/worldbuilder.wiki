@@ -43,3 +43,13 @@ The `initial` mixins can be used to reset a css property back to it's initial va
 | #initial._(padding-left)  | 0 | 
 | #initial._(padding-right)  | 0 | 
 
+**Typography**  
+
+| mixin  | css value |
+|---|---|
+| #inital._(font-style)  | normal  | 
+| #initial._(font-weight)  | normal  | 
+| #initial._(font-variant)  | normal  | 
+| #initial._(letter-spacing)  | normal  | 
+| #initial._(line-height)  | normal | 
+| #initial._(text-transform)  | none |  
