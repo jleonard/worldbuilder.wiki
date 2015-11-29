@@ -1,4 +1,4 @@
-The `initial` mixins can be used to reset a css property back to it's initial value. The mixins are applied with `#initial._(css-property-name);`
+The `initial` mixins can be used to reset a css property back to its initial value. The mixins are applied with `#initial._(css-property-name);`
 
 **Example**  
 ```css  
