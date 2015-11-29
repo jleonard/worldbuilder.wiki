@@ -46,25 +46,25 @@ The `initial` mixins can be used to reset a css property back to it's initial va
 
 **Typography**  
 
-| less mixin  | css value |
-|---|---|
-| #inital._(font-style)  | normal  | 
-| #initial._(font-weight)  | normal  | 
-| #initial._(font-variant)  | normal  | 
-| #initial._(letter-spacing)  | normal  | 
-| #initial._(line-height)  | normal | 
-| #initial._(text-transform)  | none |  
-| #initial._(text-shadow)  | none |  
+| property  | less mixin  | css value |
+|---|---|---|
+| font-style | #inital._(font-style)  | normal  | 
+| font-weight | #initial._(font-weight)  | normal  | 
+| font-variant | #initial._(font-variant)  | normal  | 
+| letter-spacing | #initial._(letter-spacing)  | normal  | 
+| line-height | #initial._(line-height)  | normal | 
+| text-transform | #initial._(text-transform)  | none |  
+| text-shadow | #initial._(text-shadow)  | none |  
 
 **Misc**  
 
-| mixin  | css value |
-|---|---|
-| #inital._(background-color)  | transparent  | 
-| #initial._(background-image)  | none  | 
-| #initial._(box-shadow)  | none  | 
-| #initial._(cursor)  | auto  | 
-| #initial._(overflow)  | visible | 
-| #initial._(transform)  | none |  
-| #initial._(transition)  | all 0 ease 0 |  
-| #initial._(z-index)  | auto | 
+| property | less mixin | css value |
+|---|---|---|
+| background-color | #inital._(background-color)  | transparent  | 
+| background-image | #initial._(background-image)  | none  | 
+| box-shadow| #initial._(box-shadow)  | none  | 
+| cursor | #initial._(cursor)  | auto  | 
+| overflow | #initial._(overflow)  | visible | 
+| transform | #initial._(transform)  | none |  
+| transition | #initial._(transition)  | all 0 ease 0 |  
+| z-index | #initial._(z-index)  | auto | 
