@@ -12,7 +12,7 @@ The `initial` mixins can be used to reset a css property back to it's initial va
 
 **Positioning** 
 
-| property  | mixin  | css value |
+| property  | less mixin  | css value |
 |---|---|---|
 | position | #inital._(position)  | static  |
 | top | #initial._(top)  | auto  |
@@ -24,29 +24,29 @@ The `initial` mixins can be used to reset a css property back to it's initial va
 
 **The Box Model**  
 
-| mixin  | css value |
-|---|---|  
-| #inital._(box-sizing)  | content-box  |
-| #inital._(height)  | auto  | 
-| #initial._(width)  | auto  | 
-| #initial._(max-height)  | auto  | 
-| #initial._(max-width)  | auto  | 
-| #initial._(min-height)  | auto | 
-| #initial._(min-width)  | auto | 
-| #initial._(margin)  | 0 | 
-| #initial._(margin-top)  | 0 | 
-| #initial._(margin-bottom)  | 0 |  
-| #initial._(margin-left)  | 0 | 
-| #initial._(margin-right)  | 0 | 
-| #initial._(padding)  | 0 | 
-| #initial._(padding-top)  | 0 | 
-| #initial._(padding-bottom)  | 0 |  
-| #initial._(padding-left)  | 0 | 
-| #initial._(padding-right)  | 0 | 
+| property  | less mixin  | css value |
+|---|---|---|  
+| box-sizing | #inital._(box-sizing)  | content-box  |
+| height | #inital._(height)  | auto  | 
+| width | #initial._(width)  | auto  | 
+| max-height | #initial._(max-height)  | auto  | 
+| max-width | #initial._(max-width)  | auto  | 
+| min-height | #initial._(min-height)  | auto | 
+| min-width | #initial._(min-width)  | auto | 
+| margin | #initial._(margin)  | 0 | 
+| margin-top | #initial._(margin-top)  | 0 | 
+| margin-bottom | #initial._(margin-bottom)  | 0 |  
+| margin-left | #initial._(margin-left)  | 0 | 
+| margin-right | #initial._(margin-right)  | 0 | 
+| padding | #initial._(padding)  | 0 | 
+| padding-top | #initial._(padding-top)  | 0 | 
+| padding-bottom | #initial._(padding-bottom)  | 0 |  
+| padding-left | #initial._(padding-left)  | 0 | 
+| padding-right | #initial._(padding-right)  | 0 | 
 
 **Typography**  
 
-| mixin  | css value |
+| less mixin  | css value |
 |---|---|
 | #inital._(font-style)  | normal  | 
 | #initial._(font-weight)  | normal  | 
